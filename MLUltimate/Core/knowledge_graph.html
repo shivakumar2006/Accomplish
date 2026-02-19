@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Knowledge Graph - Interactive Explorer</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .main-content {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+        
+        #graph-container {
+            flex: 1;
+            border: 1px solid #e0e0e0;
+            background: #f9f9f9;
+            position: relative;
+        }
+        
+        svg {
+            width: 100%;
+            height: 100%;
+            background: white;
+        }
+        
+        .sidebar {
+            width: 350px;
+            border-left: 1px solid #e0e0e0;
+            background: #f5f5f5;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+        }
+        
+        .sidebar-section {
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .sidebar-section h3 {
+            font-size: 1.1em;
+            color: #667eea;
+            margin-bottom: 12px;
+        }
+        
+        .sidebar-section p {
+            font-size: 0.95em;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        
+        .sidebar-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9em;
+            margin: 5px 0;
+            transition: background 0.3s;
+        }
+        
+        .sidebar-button:hover {
+            background: #764ba2;
+        }
+        
+        .search-box {
+            padding: 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        #search-input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.95em;
+        }
+        
+        .legend {
+            padding: 15px;
+            background: white;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+            font-size: 0.9em;
+        }
+        
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            margin-right: 10px;
+            border: 2px solid #999;
+        }
+        
+        .node {
+            stroke: #fff;
+            stroke-width: 2px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .node:hover {
+            stroke-width: 3px;
+            filter: brightness(1.2);
+        }
+        
+        .node.selected {
+            stroke: #000;
+            stroke-width: 4px;
+        }
+        
+        .link {
+            stroke: #999;
+            stroke-opacity: 0.6;
+            stroke-width: 2px;
+            transition: stroke-width 0.3s;
+        }
+        
+        .link.active {
+            stroke: #667eea;
+            stroke-width: 3px;
+            stroke-opacity: 0.8;
+        }
+        
+        .node-label {
+            pointer-events: none;
+            font-size: 12px;
+            text-anchor: middle;
+            dominant-baseline: middle;
+            font-weight: bold;
+            text-shadow: 0 0 3px white;
+        }
+        
+        .tooltip {
+            position: absolute;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 12px 16px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            max-width: 300px;
+            pointer-events: none;
+            z-index: 1000;
+            display: none;
+        }
+        
+        .info-panel {
+            display: none;
+            padding: 20px;
+            background: white;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+        
+        .info-panel.active {
+            display: block;
+        }
+        
+        .info-panel h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .info-panel p {
+            color: #555;
+            font-size: 0.9em;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        
+        .controls {
+            padding: 15px;
+            background: white;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+        
+        .control-group {
+            margin: 10px 0;
+        }
+        
+        .control-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+            font-size: 0.9em;
+        }
+        
+        .control-group input[type="range"] {
+            width: 100%;
+        }
+        
+        .footer {
+            background: #f5f5f5;
+            padding: 15px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.85em;
+            color: #666;
+            text-align: center;
+        }
+        
+        .color-field { background: #4CAF50; }
+        .color-paradigm { background: #2196F3; }
+        .color-task { background: #FF9800; }
+        .color-algorithm { background: #9C27B0; }
+        .color-application { background: #f44336; }
+        .color-technique { background: #00BCD4; }
+        .color-model_family { background: #3F51B5; }
+        .color-foundation { background: #673AB7; }
+        .color-concept { background: #E91E63; }
+        .color-metric { background: #009688; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Machine Learning Knowledge Graph</h1>
+            <p>Interactive explorer of ML concepts and their relationships</p>
+        </div>
+        
+        <div class="main-content">
+            <div id="graph-container">
+                <svg id="graph"></svg>
+                <div class="tooltip" id="tooltip"></div>
+            </div>
+            
+            <div class="sidebar">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search concepts...">
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>📊 Legend</h3>
+                    <div class="legend">
+                        <div class="legend-item">
+                            <div class="legend-color color-field"></div>
+                            <span>Field</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color color-paradigm"></div>
+                            <span>Paradigm</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color color-task"></div>
+                            <span>Task</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color color-algorithm"></div>
+                            <span>Algorithm</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color color-application"></div>
+                            <span>Application</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>🎯 Learning Paths</h3>
+                    <button class="sidebar-button" onclick="loadPath('Beginner Path')">Beginner</button>
+                    <button class="sidebar-button" onclick="loadPath('Classification Specialist')">Classification</button>
+                    <button class="sidebar-button" onclick="loadPath('Deep Learning Path')">Deep Learning</button>
+                    <button class="sidebar-button" onclick="loadPath('Unsupervised Learning')">Unsupervised</button>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>⚙️ Controls</h3>
+                    <div class="controls">
+                        <div class="control-group">
+                            <label>Zoom Level: <span id="zoom-level">1.0x</span></label>
+                            <input type="range" min="0.5" max="3" step="0.1" value="1" 
+                                   oninput="updateZoom(this.value)">
+                        </div>
+                        <button class="sidebar-button" onclick="resetGraph()">Reset View</button>
+                        <button class="sidebar-button" onclick="togglePhysics()">Toggle Physics</button>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section info-panel" id="info-panel">
+                    <h4 id="info-title"></h4>
+                    <p id="info-description"></p>
+                    <p id="info-type"></p>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>ℹ️ Instructions</h3>
+                    <p><strong>Click</strong> nodes to select and view details</p>
+                    <p><strong>Drag</strong> nodes to reposition them</p>
+                    <p><strong>Hover</strong> over nodes to see tooltips</p>
+                    <p><strong>Zoom</strong> with slider in controls</p>
+                    <p><strong>Search</strong> to highlight concepts</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>🚀 Machine Learning Ultimate Learning System v1.0 | Interactive Knowledge Graph Explorer</p>
+        </div>
+    </div>
+
+    <script>
+        // Color mapping for node types
+        const colors = {
+            'field': '#4CAF50',
+            'paradigm': '#2196F3',
+            'task': '#FF9800',
+            'algorithm': '#9C27B0',
+            'application': '#f44336',
+            'technique': '#00BCD4',
+            'model_family': '#3F51B5',
+            'foundation': '#673AB7',
+            'concept': '#E91E63',
+            'metric': '#009688'
+        };
+
+        // Data structure (simplified for web version)
+        const graphData = {
+            nodes: [
+                { id: 'ml', label: 'ML', type: 'field', x: 0, y: 0 },
+                { id: 'supervised', label: 'Supervised', type: 'paradigm', x: -150, y: -150 },
+                { id: 'unsupervised', label: 'Unsupervised', type: 'paradigm', x: 0, y: -150 },
+                { id: 'reinforcement', label: 'Reinforcement', type: 'paradigm', x: 150, y: -150 },
+                { id: 'classification', label: 'Classification', type: 'task', x: -200, y: -250 },
+                { id: 'regression', label: 'Regression', type: 'task', x: -100, y: -250 },
+                { id: 'clustering', label: 'Clustering', type: 'task', x: 0, y: -250 },
+                { id: 'dimred', label: 'Dim Reduction', type: 'task', x: 100, y: -250 },
+                { id: 'decision_tree', label: 'Decision Trees', type: 'algorithm', x: -250, y: -350 },
+                { id: 'svm', label: 'SVM', type: 'algorithm', x: -150, y: -350 },
+                { id: 'random_forest', label: 'Random Forest', type: 'algorithm', x: -200, y: -400 },
+                { id: 'kmeans', label: 'K-Means', type: 'algorithm', x: 0, y: -350 },
+                { id: 'pca', label: 'PCA', type: 'algorithm', x: 100, y: -350 },
+                { id: 'neural_networks', label: 'Neural Nets', type: 'model_family', x: 0, y: 150 },
+                { id: 'deep_learning', label: 'Deep Learning', type: 'model_family', x: 0, y: 250 },
+                { id: 'cnn', label: 'CNN', type: 'algorithm', x: -100, y: 350 },
+                { id: 'rnn', label: 'RNN', type: 'algorithm', x: 0, y: 350 },
+                { id: 'transformer', label: 'Transformer', type: 'algorithm', x: 100, y: 350 },
+                { id: 'cv', label: 'Computer Vision', type: 'application', x: -150, y: 450 },
+                { id: 'nlp', label: 'NLP', type: 'application', x: 50, y: 450 },
+                { id: 'ensemble', label: 'Ensemble', type: 'technique', x: -300, y: 0 },
+                { id: 'regularization', label: 'Regularization', type: 'technique', x: 300, y: 0 },
+                { id: 'transfer_learning', label: 'Transfer Learning', type: 'technique', x: 300, y: 150 }
+            ],
+            links: [
+                { source: 'ml', target: 'supervised' },
+                { source: 'ml', target: 'unsupervised' },
+                { source: 'ml', target: 'reinforcement' },
+                { source: 'ml', target: 'neural_networks' },
+                { source: 'supervised', target: 'classification' },
+                { source: 'supervised', target: 'regression' },
+                { source: 'unsupervised', target: 'clustering' },
+                { source: 'unsupervised', target: 'dimred' },
+                { source: 'classification', target: 'decision_tree' },
+                { source: 'classification', target: 'svm' },
+                { source: 'classification', target: 'random_forest' },
+                { source: 'clustering', target: 'kmeans' },
+                { source: 'dimred', target: 'pca' },
+                { source: 'neural_networks', target: 'deep_learning' },
+                { source: 'deep_learning', target: 'cnn' },
+                { source: 'deep_learning', target: 'rnn' },
+                { source: 'deep_learning', target: 'transformer' },
+                { source: 'cnn', target: 'cv' },
+                { source: 'rnn', target: 'nlp' },
+                { source: 'transformer', target: 'nlp' },
+                { source: 'ml', target: 'ensemble' },
+                { source: 'ml', target: 'regularization' },
+                { source: 'deep_learning', target: 'transfer_learning' }
+            ]
+        };
+
+        let simulation;
+        let selectedNode = null;
+        let physicsEnabled = true;
+
+        function initGraph() {
+            const width = document.getElementById('graph-container').clientWidth;
+            const height = document.getElementById('graph-container').clientHeight;
+
+            const svg = d3.select('#graph');
+
+            // Create force simulation
+            simulation = d3.forceSimulation(graphData.nodes)
+                .force('link', d3.forceLink(graphData.links)
+                    .id(d => d.id)
+                    .distance(100))
+                .force('charge', d3.forceManyBody().strength(-500))
+                .force('center', d3.forceCenter(width / 2, height / 2))
+                .force('collide', d3.forceCollide().radius(40));
+
+            // Add links
+            const link = svg.append('g')
+                .selectAll('line')
+                .data(graphData.links)
+                .enter()
+                .append('line')
+                .attr('class', 'link');
+
+            // Add nodes
+            const node = svg.append('g')
+                .selectAll('circle')
+                .data(graphData.nodes)
+                .enter()
+                .append('circle')
+                .attr('class', 'node')
+                .attr('r', 25)
+                .attr('fill', d => colors[d.type] || '#ccc')
+                .on('click', function(event, d) {
+                    selectedNode = d;
+                    d3.selectAll('.node').classed('selected', false);
+                    d3.select(this).classed('selected', true);
+                    showInfo(d);
+                })
+                .on('mouseenter', function(event, d) {
+                    const tooltip = document.getElementById('tooltip');
+                    tooltip.textContent = d.label;
+                    tooltip.style.display = 'block';
+                    tooltip.style.left = (event.pageX + 10) + 'px';
+                    tooltip.style.top = (event.pageY + 10) + 'px';
+                })
+                .on('mousemove', function(event) {
+                    const tooltip = document.getElementById('tooltip');
+                    tooltip.style.left = (event.pageX + 10) + 'px';
+                    tooltip.style.top = (event.pageY + 10) + 'px';
+                })
+                .on('mouseleave', function() {
+                    document.getElementById('tooltip').style.display = 'none';
+                })
+                .call(d3.drag()
+                    .on('start', dragStarted)
+                    .on('drag', dragged)
+                    .on('end', dragEnded));
+
+            // Add labels
+            const label = svg.append('g')
+                .selectAll('text')
+                .data(graphData.nodes)
+                .enter()
+                .append('text')
+                .attr('class', 'node-label')
+                .text(d => d.label);
+
+            // Update positions on simulation tick
+            simulation.on('tick', () => {
+                link
+                    .attr('x1', d => d.source.x)
+                    .attr('y1', d => d.source.y)
+                    .attr('x2', d => d.target.x)
+                    .attr('y2', d => d.target.y);
+
+                node
+                    .attr('cx', d => d.x)
+                    .attr('cy', d => d.y);
+
+                label
+                    .attr('x', d => d.x)
+                    .attr('y', d => d.y);
+            });
+
+            function dragStarted(event, d) {
+                if (!event.active) simulation.alphaTarget(0.3).restart();
+                d.fx = d.x;
+                d.fy = d.y;
+            }
+
+            function dragged(event, d) {
+                d.fx = event.x;
+                d.fy = event.y;
+            }
+
+            function dragEnded(event, d) {
+                if (!event.active) simulation.alphaTarget(0);
+                d.fx = null;
+                d.fy = null;
+            }
+        }
+
+        function showInfo(node) {
+            const infoPanel = document.getElementById('info-panel');
+            document.getElementById('info-title').textContent = node.label;
+            document.getElementById('info-description').textContent = `Type: ${node.type}`;
+            document.getElementById('info-type').textContent = `ID: ${node.id}`;
+            infoPanel.classList.add('active');
+        }
+
+        function resetGraph() {
+            selectedNode = null;
+            d3.selectAll('.node').classed('selected', false);
+            simulation.alpha(1).restart();
+        }
+
+        function togglePhysics() {
+            physicsEnabled = !physicsEnabled;
+            if (physicsEnabled) {
+                simulation.alpha(1).restart();
+            } else {
+                simulation.stop();
+            }
+        }
+
+        function updateZoom(value) {
+            document.getElementById('zoom-level').textContent = (value * 1).toFixed(1) + 'x';
+            d3.select('#graph').attr('transform', `scale(${value})`);
+        }
+
+        function loadPath(pathName) {
+            alert(`Loading path: ${pathName}\nThis would highlight the recommended learning sequence.`);
+        }
+
+        // Initialize graph on load
+        window.addEventListener('load', initGraph);
+        window.addEventListener('resize', () => {
+            // Could add resize handling here
+        });
+
+        // Search functionality
+        document.getElementById('search-input').addEventListener('input', (e) => {
+            const search = e.target.value.toLowerCase();
+            d3.selectAll('.node').style('opacity', d => 
+                d.label.toLowerCase().includes(search) || search === '' ? 1 : 0.3
+            );
+        });
+    </script>
+</body>
+</html>

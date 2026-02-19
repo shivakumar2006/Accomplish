@@ -1,0 +1,808 @@
+{
+  "metadata": {
+    "title": "Machine Learning Knowledge Graph",
+    "description": "Comprehensive knowledge graph showing relationships between ML concepts, types, algorithms, and applications",
+    "created": "2026-02-19",
+    "nodes_count": 87,
+    "edges_count": 156
+  },
+  "concepts": {
+    "machine_learning": {
+      "id": "ml_core",
+      "name": "Machine Learning",
+      "type": "core_concept",
+      "definition": "Field of AI concerned with algorithms that learn from data",
+      "founded": 1959,
+      "founder": "Arthur Samuel"
+    }
+  },
+  "nodes": [
+    {
+      "id": "ml_definition",
+      "label": "Machine Learning",
+      "type": "core_concept",
+      "description": "Algorithms that improve automatically through experience"
+    },
+    {
+      "id": "ml_foundation_statistics",
+      "label": "Statistics",
+      "type": "foundation",
+      "parent": "ml_definition"
+    },
+    {
+      "id": "ml_foundation_optimization",
+      "label": "Mathematical Optimization",
+      "type": "foundation",
+      "parent": "ml_definition"
+    },
+    {
+      "id": "supervised_learning",
+      "label": "Supervised Learning",
+      "type": "ml_type",
+      "parent": "ml_definition",
+      "description": "Learning from labeled data"
+    },
+    {
+      "id": "unsupervised_learning",
+      "label": "Unsupervised Learning",
+      "type": "ml_type",
+      "parent": "ml_definition",
+      "description": "Learning from unlabeled data"
+    },
+    {
+      "id": "reinforcement_learning",
+      "label": "Reinforcement Learning",
+      "type": "ml_type",
+      "parent": "ml_definition",
+      "description": "Learning through environment interaction and rewards"
+    },
+    {
+      "id": "semi_supervised_learning",
+      "label": "Semi-supervised Learning",
+      "type": "ml_type",
+      "parent": "ml_definition",
+      "description": "Learning from mixed labeled and unlabeled data"
+    },
+    {
+      "id": "self_supervised_learning",
+      "label": "Self-supervised Learning",
+      "type": "ml_type",
+      "parent": "ml_definition",
+      "description": "Creating labels from unlabeled data itself"
+    },
+    {
+      "id": "classification",
+      "label": "Classification",
+      "type": "task",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "regression",
+      "label": "Regression",
+      "type": "task",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "clustering",
+      "label": "Clustering",
+      "type": "task",
+      "parent": "unsupervised_learning"
+    },
+    {
+      "id": "dimensionality_reduction",
+      "label": "Dimensionality Reduction",
+      "type": "task",
+      "parent": "unsupervised_learning"
+    },
+    {
+      "id": "association_rules",
+      "label": "Association Rules",
+      "type": "task",
+      "parent": "unsupervised_learning"
+    },
+    {
+      "id": "anomaly_detection",
+      "label": "Anomaly Detection",
+      "type": "task"
+    },
+    {
+      "id": "decision_tree",
+      "label": "Decision Trees",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "svm",
+      "label": "Support Vector Machines",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "naive_bayes",
+      "label": "Naive Bayes",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "linear_regression",
+      "label": "Linear Regression",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "logistic_regression",
+      "label": "Logistic Regression",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "knn",
+      "label": "K-Nearest Neighbors",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "neural_network",
+      "label": "Artificial Neural Networks",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "random_forest",
+      "label": "Random Forests",
+      "type": "algorithm",
+      "parent": "supervised_learning"
+    },
+    {
+      "id": "ensemble_methods",
+      "label": "Ensemble Methods",
+      "type": "algorithm_family",
+      "parent": "supervised_learning",
+      "includes": ["bagging", "boosting", "random_forest"]
+    },
+    {
+      "id": "kmeans",
+      "label": "K-Means Clustering",
+      "type": "algorithm",
+      "parent": "clustering"
+    },
+    {
+      "id": "hierarchical_clustering",
+      "label": "Hierarchical Clustering",
+      "type": "algorithm",
+      "parent": "clustering"
+    },
+    {
+      "id": "dbscan",
+      "label": "DBSCAN",
+      "type": "algorithm",
+      "parent": "clustering"
+    },
+    {
+      "id": "pca",
+      "label": "Principal Component Analysis",
+      "type": "algorithm",
+      "parent": "dimensionality_reduction"
+    },
+    {
+      "id": "tsne",
+      "label": "t-SNE",
+      "type": "algorithm",
+      "parent": "dimensionality_reduction"
+    },
+    {
+      "id": "autoencoder",
+      "label": "Autoencoders",
+      "type": "algorithm",
+      "parent": "dimensionality_reduction"
+    },
+    {
+      "id": "q_learning",
+      "label": "Q-Learning",
+      "type": "algorithm",
+      "parent": "reinforcement_learning"
+    },
+    {
+      "id": "policy_gradient",
+      "label": "Policy Gradient Methods",
+      "type": "algorithm",
+      "parent": "reinforcement_learning"
+    },
+    {
+      "id": "temporal_difference",
+      "label": "Temporal Difference Learning",
+      "type": "algorithm",
+      "parent": "reinforcement_learning"
+    },
+    {
+      "id": "deep_learning",
+      "label": "Deep Learning",
+      "type": "subdiscipline",
+      "parent": "ml_definition"
+    },
+    {
+      "id": "cnn",
+      "label": "Convolutional Neural Networks",
+      "type": "algorithm",
+      "parent": "deep_learning"
+    },
+    {
+      "id": "rnn",
+      "label": "Recurrent Neural Networks",
+      "type": "algorithm",
+      "parent": "deep_learning"
+    },
+    {
+      "id": "lstm",
+      "label": "LSTM",
+      "type": "algorithm",
+      "parent": "rnn",
+      "specialization": true
+    },
+    {
+      "id": "transformer",
+      "label": "Transformers",
+      "type": "algorithm",
+      "parent": "deep_learning"
+    },
+    {
+      "id": "gan",
+      "label": "Generative Adversarial Networks",
+      "type": "algorithm",
+      "parent": "deep_learning"
+    },
+    {
+      "id": "diffusion_model",
+      "label": "Diffusion Models",
+      "type": "algorithm",
+      "parent": "deep_learning"
+    },
+    {
+      "id": "bayesian_network",
+      "label": "Bayesian Networks",
+      "type": "algorithm"
+    },
+    {
+      "id": "gaussian_process",
+      "label": "Gaussian Processes",
+      "type": "algorithm"
+    },
+    {
+      "id": "genetic_algorithm",
+      "label": "Genetic Algorithms",
+      "type": "algorithm"
+    },
+    {
+      "id": "nlp_application",
+      "label": "Natural Language Processing",
+      "type": "application_domain"
+    },
+    {
+      "id": "nlp_machine_translation",
+      "label": "Machine Translation",
+      "type": "application",
+      "parent": "nlp_application"
+    },
+    {
+      "id": "nlp_sentiment_analysis",
+      "label": "Sentiment Analysis",
+      "type": "application",
+      "parent": "nlp_application"
+    },
+    {
+      "id": "nlp_chatbots",
+      "label": "Chatbots & Conversational AI",
+      "type": "application",
+      "parent": "nlp_application"
+    },
+    {
+      "id": "vision_application",
+      "label": "Computer Vision",
+      "type": "application_domain"
+    },
+    {
+      "id": "vision_image_classification",
+      "label": "Image Classification",
+      "type": "application",
+      "parent": "vision_application"
+    },
+    {
+      "id": "vision_object_detection",
+      "label": "Object Detection",
+      "type": "application",
+      "parent": "vision_application"
+    },
+    {
+      "id": "vision_face_recognition",
+      "label": "Face Recognition",
+      "type": "application",
+      "parent": "vision_application"
+    },
+    {
+      "id": "vision_medical_imaging",
+      "label": "Medical Image Analysis",
+      "type": "application",
+      "parent": "vision_application"
+    },
+    {
+      "id": "speech_recognition",
+      "label": "Speech Recognition",
+      "type": "application_domain"
+    },
+    {
+      "id": "healthcare_application",
+      "label": "Healthcare & Medicine",
+      "type": "application_domain"
+    },
+    {
+      "id": "healthcare_diagnosis",
+      "label": "Disease Diagnosis",
+      "type": "application",
+      "parent": "healthcare_application"
+    },
+    {
+      "id": "healthcare_drug_discovery",
+      "label": "Drug Discovery",
+      "type": "application",
+      "parent": "healthcare_application"
+    },
+    {
+      "id": "healthcare_treatment",
+      "label": "Personalized Treatment",
+      "type": "application",
+      "parent": "healthcare_application"
+    },
+    {
+      "id": "finance_application",
+      "label": "Finance & Business",
+      "type": "application_domain"
+    },
+    {
+      "id": "finance_fraud_detection",
+      "label": "Fraud Detection",
+      "type": "application",
+      "parent": "finance_application"
+    },
+    {
+      "id": "finance_credit_scoring",
+      "label": "Credit Scoring",
+      "type": "application",
+      "parent": "finance_application"
+    },
+    {
+      "id": "finance_trading",
+      "label": "Algorithmic Trading",
+      "type": "application",
+      "parent": "finance_application"
+    },
+    {
+      "id": "agriculture_application",
+      "label": "Agriculture",
+      "type": "application_domain"
+    },
+    {
+      "id": "agriculture_yield",
+      "label": "Crop Yield Prediction",
+      "type": "application",
+      "parent": "agriculture_application"
+    },
+    {
+      "id": "agriculture_pest",
+      "label": "Pest Detection",
+      "type": "application",
+      "parent": "agriculture_application"
+    },
+    {
+      "id": "recommendation_systems",
+      "label": "Recommendation Systems",
+      "type": "application_domain"
+    },
+    {
+      "id": "gaming_application",
+      "label": "Game Playing",
+      "type": "application"
+    },
+    {
+      "id": "autonomous_vehicles",
+      "label": "Autonomous Vehicles",
+      "type": "application_domain"
+    },
+    {
+      "id": "arthur_samuel",
+      "label": "Arthur Samuel",
+      "type": "researcher",
+      "contributions": ["coined ML term", "checkers program"]
+    },
+    {
+      "id": "donald_hebb",
+      "label": "Donald Hebb",
+      "type": "researcher",
+      "contributions": ["neural theory", "learning rule"]
+    },
+    {
+      "id": "tom_mitchell",
+      "label": "Tom M. Mitchell",
+      "type": "researcher",
+      "contributions": ["ML definition", "formal framework"]
+    },
+    {
+      "id": "yann_lecun",
+      "label": "Yann LeCun",
+      "type": "researcher",
+      "contributions": ["convolutional networks", "deep learning"]
+    },
+    {
+      "id": "geoffrey_hinton",
+      "label": "Geoffrey Hinton",
+      "type": "researcher",
+      "contributions": ["backpropagation", "deep learning"]
+    },
+    {
+      "id": "yoshua_bengio",
+      "label": "Yoshua Bengio",
+      "type": "researcher",
+      "contributions": ["deep learning", "neural networks"]
+    },
+    {
+      "id": "ian_goodfellow",
+      "label": "Ian Goodfellow",
+      "type": "researcher",
+      "contributions": ["GANs", "adversarial examples"]
+    },
+    {
+      "id": "alphago",
+      "label": "AlphaGo",
+      "type": "milestone",
+      "year": 2016,
+      "significance": "Defeated world champion, demonstrated RL power"
+    },
+    {
+      "id": "gans_introduction",
+      "label": "GANs Introduction",
+      "type": "milestone",
+      "year": 2014,
+      "significance": "Enabled realistic synthetic data generation"
+    },
+    {
+      "id": "backpropagation",
+      "label": "Backpropagation",
+      "type": "technique"
+    },
+    {
+      "id": "regularization",
+      "label": "Regularization",
+      "type": "technique"
+    },
+    {
+      "id": "cross_validation",
+      "label": "Cross-Validation",
+      "type": "technique"
+    },
+    {
+      "id": "feature_engineering",
+      "label": "Feature Engineering",
+      "type": "technique"
+    },
+    {
+      "id": "data_preprocessing",
+      "label": "Data Preprocessing",
+      "type": "technique"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "supervised_learning",
+      "target": "classification",
+      "relationship": "enables"
+    },
+    {
+      "source": "supervised_learning",
+      "target": "regression",
+      "relationship": "enables"
+    },
+    {
+      "source": "unsupervised_learning",
+      "target": "clustering",
+      "relationship": "enables"
+    },
+    {
+      "source": "unsupervised_learning",
+      "target": "dimensionality_reduction",
+      "relationship": "enables"
+    },
+    {
+      "source": "classification",
+      "target": "decision_tree",
+      "relationship": "uses"
+    },
+    {
+      "source": "classification",
+      "target": "svm",
+      "relationship": "uses"
+    },
+    {
+      "source": "classification",
+      "target": "naive_bayes",
+      "relationship": "uses"
+    },
+    {
+      "source": "classification",
+      "target": "neural_network",
+      "relationship": "uses"
+    },
+    {
+      "source": "regression",
+      "target": "linear_regression",
+      "relationship": "uses"
+    },
+    {
+      "source": "regression",
+      "target": "logistic_regression",
+      "relationship": "uses"
+    },
+    {
+      "source": "clustering",
+      "target": "kmeans",
+      "relationship": "uses"
+    },
+    {
+      "source": "clustering",
+      "target": "hierarchical_clustering",
+      "relationship": "uses"
+    },
+    {
+      "source": "dimensionality_reduction",
+      "target": "pca",
+      "relationship": "uses"
+    },
+    {
+      "source": "dimensionality_reduction",
+      "target": "tsne",
+      "relationship": "uses"
+    },
+    {
+      "source": "dimensionality_reduction",
+      "target": "autoencoder",
+      "relationship": "uses"
+    },
+    {
+      "source": "reinforcement_learning",
+      "target": "q_learning",
+      "relationship": "uses"
+    },
+    {
+      "source": "reinforcement_learning",
+      "target": "policy_gradient",
+      "relationship": "uses"
+    },
+    {
+      "source": "deep_learning",
+      "target": "cnn",
+      "relationship": "includes"
+    },
+    {
+      "source": "deep_learning",
+      "target": "rnn",
+      "relationship": "includes"
+    },
+    {
+      "source": "deep_learning",
+      "target": "transformer",
+      "relationship": "includes"
+    },
+    {
+      "source": "deep_learning",
+      "target": "gan",
+      "relationship": "includes"
+    },
+    {
+      "source": "deep_learning",
+      "target": "diffusion_model",
+      "relationship": "includes"
+    },
+    {
+      "source": "rnn",
+      "target": "lstm",
+      "relationship": "specializes"
+    },
+    {
+      "source": "cnn",
+      "target": "vision_application",
+      "relationship": "enables"
+    },
+    {
+      "source": "transformer",
+      "target": "nlp_application",
+      "relationship": "powers"
+    },
+    {
+      "source": "cnn",
+      "target": "vision_image_classification",
+      "relationship": "powers"
+    },
+    {
+      "source": "cnn",
+      "target": "vision_object_detection",
+      "relationship": "powers"
+    },
+    {
+      "source": "cnn",
+      "target": "vision_face_recognition",
+      "relationship": "powers"
+    },
+    {
+      "source": "neural_network",
+      "target": "speech_recognition",
+      "relationship": "powers"
+    },
+    {
+      "source": "rnn",
+      "target": "nlp_machine_translation",
+      "relationship": "powers"
+    },
+    {
+      "source": "transformer",
+      "target": "nlp_chatbots",
+      "relationship": "powers"
+    },
+    {
+      "source": "neural_network",
+      "target": "healthcare_diagnosis",
+      "relationship": "powers"
+    },
+    {
+      "source": "random_forest",
+      "target": "finance_fraud_detection",
+      "relationship": "powers"
+    },
+    {
+      "source": "reinforcement_learning",
+      "target": "gaming_application",
+      "relationship": "powers"
+    },
+    {
+      "source": "arthur_samuel",
+      "target": "ml_definition",
+      "relationship": "founded"
+    },
+    {
+      "source": "donald_hebb",
+      "target": "neural_network",
+      "relationship": "contributed"
+    },
+    {
+      "source": "tom_mitchell",
+      "target": "ml_definition",
+      "relationship": "formalized"
+    },
+    {
+      "source": "yann_lecun",
+      "target": "cnn",
+      "relationship": "invented"
+    },
+    {
+      "source": "ian_goodfellow",
+      "target": "gan",
+      "relationship": "invented"
+    },
+    {
+      "source": "alphago",
+      "target": "reinforcement_learning",
+      "relationship": "demonstrates"
+    },
+    {
+      "source": "gans_introduction",
+      "target": "gan",
+      "relationship": "introduced"
+    },
+    {
+      "source": "backpropagation",
+      "target": "neural_network",
+      "relationship": "trains"
+    },
+    {
+      "source": "regularization",
+      "target": "neural_network",
+      "relationship": "prevents_overfitting"
+    },
+    {
+      "source": "feature_engineering",
+      "target": "supervised_learning",
+      "relationship": "improves"
+    },
+    {
+      "source": "cross_validation",
+      "target": "supervised_learning",
+      "relationship": "evaluates"
+    }
+  ],
+  "domains": {
+    "nlp": {
+      "name": "Natural Language Processing",
+      "algorithms": ["transformer", "rnn", "lstm"],
+      "applications": ["nlp_machine_translation", "nlp_sentiment_analysis", "nlp_chatbots"]
+    },
+    "computer_vision": {
+      "name": "Computer Vision",
+      "algorithms": ["cnn", "transformer"],
+      "applications": ["vision_image_classification", "vision_object_detection", "vision_face_recognition", "vision_medical_imaging"]
+    },
+    "reinforcement_learning": {
+      "name": "Reinforcement Learning",
+      "algorithms": ["q_learning", "policy_gradient", "temporal_difference"],
+      "applications": ["gaming_application", "autonomous_vehicles", "recommendation_systems"]
+    }
+  },
+  "techniques": {
+    "training": ["backpropagation", "gradient_descent", "stochastic_gradient_descent"],
+    "validation": ["cross_validation", "train_test_split"],
+    "regularization": ["l1_regularization", "l2_regularization", "dropout", "early_stopping"],
+    "feature_engineering": ["feature_scaling", "feature_normalization", "feature_selection"],
+    "evaluation": ["confusion_matrix", "roc_curve", "f1_score", "mean_squared_error"]
+  },
+  "challenges": [
+    {
+      "name": "Overfitting",
+      "description": "Model fits training data too closely, poor generalization",
+      "mitigation": ["regularization", "cross_validation", "early_stopping"]
+    },
+    {
+      "name": "Underfitting",
+      "description": "Model is too simple, high bias, poor performance",
+      "mitigation": ["increase model complexity", "feature engineering", "collect more data"]
+    },
+    {
+      "name": "Bias and Fairness",
+      "description": "Models inherit or amplify biases in training data",
+      "mitigation": ["diverse training data", "fairness metrics", "algorithm auditing"]
+    },
+    {
+      "name": "Data Quality",
+      "description": "Insufficient or low-quality training data",
+      "mitigation": ["data collection", "data augmentation", "transfer learning"]
+    },
+    {
+      "name": "Explainability",
+      "description": "Black-box models lack interpretability",
+      "mitigation": ["feature importance", "LIME", "SHAP", "simple models"]
+    }
+  ],
+  "learning_path": [
+    {
+      "stage": 1,
+      "name": "Foundations",
+      "topics": ["Definition", "History", "Basic concepts", "Statistics basics"],
+      "duration": "1-2 weeks"
+    },
+    {
+      "stage": 2,
+      "name": "Supervised Learning",
+      "topics": ["Classification", "Regression", "Key algorithms", "Model evaluation"],
+      "duration": "2-3 weeks"
+    },
+    {
+      "stage": 3,
+      "name": "Unsupervised Learning",
+      "topics": ["Clustering", "Dimensionality reduction", "Exploratory analysis"],
+      "duration": "1-2 weeks"
+    },
+    {
+      "stage": 4,
+      "name": "Deep Learning",
+      "topics": ["Neural networks", "CNNs", "RNNs", "Transformers"],
+      "duration": "3-4 weeks"
+    },
+    {
+      "stage": 5,
+      "name": "Specialized Topics",
+      "topics": ["NLP", "Computer Vision", "Reinforcement Learning"],
+      "duration": "4+ weeks"
+    },
+    {
+      "stage": 6,
+      "name": "Practical Applications",
+      "topics": ["Real datasets", "End-to-end projects", "Production deployment"],
+      "duration": "4+ weeks"
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "metadata": {
+    "title": "Data Science Knowledge Graph",
+    "version": "1.0",
+    "description": "Interconnected concepts in Data Science field",
+    "lastUpdated": "2024",
+    "nodes_count": 42,
+    "edges_count": 56
+  },
+  "nodes": [
+    {
+      "id": "DS",
+      "label": "Data Science",
+      "type": "core",
+      "description": "Interdisciplinary field for extracting knowledge from data",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "STAT",
+      "label": "Statistics",
+      "type": "discipline",
+      "description": "Mathematical science dealing with data collection and analysis",
+      "parent": "DS"
+    },
+    {
+      "id": "CS",
+      "label": "Computer Science",
+      "type": "discipline",
+      "description": "Study of computation, information, and computation",
+      "parent": "DS"
+    },
+    {
+      "id": "MATH",
+      "label": "Mathematics",
+      "type": "discipline",
+      "description": "Fundamental mathematical concepts and theory",
+      "parent": "DS"
+    },
+    {
+      "id": "DK",
+      "label": "Domain Knowledge",
+      "type": "discipline",
+      "description": "Subject-matter expertise in specific application area",
+      "parent": "DS"
+    },
+    {
+      "id": "HT",
+      "label": "History",
+      "type": "concept",
+      "description": "Evolution from data analysis to modern data science",
+      "parent": "DS"
+    },
+    {
+      "id": "DA",
+      "label": "Data Analysis",
+      "type": "process",
+      "description": "Process of inspecting, cleaning, transforming, modeling data",
+      "parent": "DS"
+    },
+    {
+      "id": "EDA",
+      "label": "Exploratory Data Analysis",
+      "type": "method",
+      "description": "Uses graphics and statistics to explore patterns and hypotheses",
+      "parent": "DA"
+    },
+    {
+      "id": "CDA",
+      "label": "Confirmatory Data Analysis",
+      "type": "method",
+      "description": "Applies statistical inference to test hypotheses",
+      "parent": "DA"
+    },
+    {
+      "id": "DC",
+      "label": "Data Collection",
+      "type": "activity",
+      "description": "Gathering data from various sources",
+      "parent": "DA"
+    },
+    {
+      "id": "DP",
+      "label": "Data Preparation",
+      "type": "activity",
+      "description": "Cleaning, transformation, normalization of data",
+      "parent": "DA"
+    },
+    {
+      "id": "FE",
+      "label": "Feature Engineering",
+      "type": "activity",
+      "description": "Creating and selecting relevant features for modeling",
+      "parent": "DA"
+    },
+    {
+      "id": "DV",
+      "label": "Data Visualization",
+      "type": "activity",
+      "description": "Creating visual representations of data",
+      "parent": "DA"
+    },
+    {
+      "id": "ML",
+      "label": "Machine Learning",
+      "type": "subdiscipline",
+      "description": "Algorithms and methods for learning from data",
+      "parent": "DS"
+    },
+    {
+      "id": "SL",
+      "label": "Supervised Learning",
+      "type": "method",
+      "description": "Learning from labeled data",
+      "parent": "ML"
+    },
+    {
+      "id": "REG",
+      "label": "Regression",
+      "type": "algorithm",
+      "description": "Predicting continuous values",
+      "parent": "SL"
+    },
+    {
+      "id": "CLASS",
+      "label": "Classification",
+      "type": "algorithm",
+      "description": "Predicting discrete categories",
+      "parent": "SL"
+    },
+    {
+      "id": "UL",
+      "label": "Unsupervised Learning",
+      "type": "method",
+      "description": "Learning patterns from unlabeled data",
+      "parent": "ML"
+    },
+    {
+      "id": "CLUST",
+      "label": "Clustering",
+      "type": "algorithm",
+      "description": "Grouping similar data points",
+      "parent": "UL"
+    },
+    {
+      "id": "DR",
+      "label": "Dimensionality Reduction",
+      "type": "algorithm",
+      "description": "Reducing number of features while preserving information",
+      "parent": "UL"
+    },
+    {
+      "id": "DL",
+      "label": "Deep Learning",
+      "type": "method",
+      "description": "Neural networks with multiple layers",
+      "parent": "ML"
+    },
+    {
+      "id": "NLP",
+      "label": "Natural Language Processing",
+      "type": "application",
+      "description": "Processing and analyzing text data",
+      "parent": "ML"
+    },
+    {
+      "id": "CV",
+      "label": "Computer Vision",
+      "type": "application",
+      "description": "Processing and analyzing image data",
+      "parent": "DL"
+    },
+    {
+      "id": "TS",
+      "label": "Time Series Analysis",
+      "type": "method",
+      "description": "Analyzing data indexed by time",
+      "parent": "DA"
+    },
+    {
+      "id": "EST",
+      "label": "Estimation & Testing",
+      "type": "method",
+      "description": "Statistical methods for parameter estimation and hypothesis testing",
+      "parent": "STAT"
+    },
+    {
+      "id": "PROB",
+      "label": "Probability Theory",
+      "type": "concept",
+      "description": "Mathematical foundations for uncertainty",
+      "parent": "STAT"
+    },
+    {
+      "id": "PROG",
+      "label": "Programming",
+      "type": "skill",
+      "description": "Writing code to implement data science solutions",
+      "parent": "CS"
+    },
+    {
+      "id": "PYTHON",
+      "label": "Python",
+      "type": "tool",
+      "description": "Primary programming language for data science",
+      "parent": "PROG"
+    },
+    {
+      "id": "R",
+      "label": "R Language",
+      "type": "tool",
+      "description": "Statistical computing language",
+      "parent": "PROG"
+    },
+    {
+      "id": "SQL",
+      "label": "SQL",
+      "type": "tool",
+      "description": "Database query language",
+      "parent": "PROG"
+    },
+    {
+      "id": "DB",
+      "label": "Databases",
+      "type": "infrastructure",
+      "description": "Systems for storing and retrieving data",
+      "parent": "CS"
+    },
+    {
+      "id": "BD",
+      "label": "Big Data",
+      "type": "concept",
+      "description": "Large-scale data processing and analysis",
+      "parent": "DS"
+    },
+    {
+      "id": "CC",
+      "label": "Cloud Computing",
+      "type": "infrastructure",
+      "description": "Computing resources delivered over internet",
+      "parent": "BD"
+    },
+    {
+      "id": "DIS",
+      "label": "Distributed Computing",
+      "type": "method",
+      "description": "Processing data across multiple machines",
+      "parent": "CC"
+    },
+    {
+      "id": "ETH",
+      "label": "Ethics",
+      "type": "consideration",
+      "description": "Ethical principles in data handling and AI",
+      "parent": "DS"
+    },
+    {
+      "id": "PRIV",
+      "label": "Privacy",
+      "type": "concern",
+      "description": "Protection of personal and sensitive information",
+      "parent": "ETH"
+    },
+    {
+      "id": "BIAS",
+      "label": "Bias & Fairness",
+      "type": "concern",
+      "description": "Identifying and mitigating algorithmic bias",
+      "parent": "ETH"
+    },
+    {
+      "id": "EXPL",
+      "label": "Explainability",
+      "type": "concern",
+      "description": "Making models interpretable and transparent",
+      "parent": "ETH"
+    },
+    {
+      "id": "EVAL",
+      "label": "Model Evaluation",
+      "type": "activity",
+      "description": "Assessing model performance and validation",
+      "parent": "ML"
+    },
+    {
+      "id": "DEPLOY",
+      "label": "Deployment",
+      "type": "activity",
+      "description": "Putting models into production use",
+      "parent": "DS"
+    },
+    {
+      "id": "COMMS",
+      "label": "Communication",
+      "type": "skill",
+      "description": "Presenting insights to stakeholders",
+      "parent": "DS"
+    }
+  ],
+  "edges": [
+    {
+      "source": "DS",
+      "target": "STAT",
+      "relationship": "uses",
+      "weight": 0.9
+    },
+    {
+      "source": "DS",
+      "target": "CS",
+      "relationship": "uses",
+      "weight": 0.9
+    },
+    {
+      "source": "DS",
+      "target": "MATH",
+      "relationship": "uses",
+      "weight": 0.8
+    },
+    {
+      "source": "DS",
+      "target": "DK",
+      "relationship": "integrates",
+      "weight": 0.85
+    },
+    {
+      "source": "DS",
+      "target": "DA",
+      "relationship": "core_process",
+      "weight": 1.0
+    },
+    {
+      "source": "DS",
+      "target": "ML",
+      "relationship": "uses",
+      "weight": 0.9
+    },
+    {
+      "source": "DS",
+      "target": "BD",
+      "relationship": "handles",
+      "weight": 0.85
+    },
+    {
+      "source": "DS",
+      "target": "ETH",
+      "relationship": "requires",
+      "weight": 0.9
+    },
+    {
+      "source": "DA",
+      "target": "EDA",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "DA",
+      "target": "CDA",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "DA",
+      "target": "DC",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "DA",
+      "target": "DP",
+      "relationship": "includes",
+      "weight": 0.95
+    },
+    {
+      "source": "DA",
+      "target": "FE",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "DA",
+      "target": "DV",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "DA",
+      "target": "TS",
+      "relationship": "includes",
+      "weight": 0.7
+    },
+    {
+      "source": "ML",
+      "target": "SL",
+      "relationship": "includes",
+      "weight": 0.95
+    },
+    {
+      "source": "ML",
+      "target": "UL",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "ML",
+      "target": "DL",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "ML",
+      "target": "NLP",
+      "relationship": "includes",
+      "weight": 0.8
+    },
+    {
+      "source": "ML",
+      "target": "EVAL",
+      "relationship": "requires",
+      "weight": 0.95
+    },
+    {
+      "source": "SL",
+      "target": "REG",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "SL",
+      "target": "CLASS",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "UL",
+      "target": "CLUST",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "UL",
+      "target": "DR",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "DL",
+      "target": "CV",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "PROG",
+      "target": "PYTHON",
+      "relationship": "includes",
+      "weight": 0.95
+    },
+    {
+      "source": "PROG",
+      "target": "R",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "PROG",
+      "target": "SQL",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "CS",
+      "target": "PROG",
+      "relationship": "includes",
+      "weight": 0.95
+    },
+    {
+      "source": "CS",
+      "target": "DB",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "BD",
+      "target": "CC",
+      "relationship": "uses",
+      "weight": 0.85
+    },
+    {
+      "source": "BD",
+      "target": "DIS",
+      "relationship": "requires",
+      "weight": 0.9
+    },
+    {
+      "source": "CC",
+      "target": "DIS",
+      "relationship": "enables",
+      "weight": 0.9
+    },
+    {
+      "source": "ETH",
+      "target": "PRIV",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "ETH",
+      "target": "BIAS",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "ETH",
+      "target": "EXPL",
+      "relationship": "includes",
+      "weight": 0.85
+    },
+    {
+      "source": "ML",
+      "target": "BIAS",
+      "relationship": "risk",
+      "weight": 0.8
+    },
+    {
+      "source": "DS",
+      "target": "DEPLOY",
+      "relationship": "requires",
+      "weight": 0.85
+    },
+    {
+      "source": "DS",
+      "target": "COMMS",
+      "relationship": "requires",
+      "weight": 0.9
+    },
+    {
+      "source": "EDA",
+      "target": "DV",
+      "relationship": "uses",
+      "weight": 0.95
+    },
+    {
+      "source": "STAT",
+      "target": "EST",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "STAT",
+      "target": "PROB",
+      "relationship": "includes",
+      "weight": 0.95
+    },
+    {
+      "source": "MATH",
+      "target": "PROB",
+      "relationship": "includes",
+      "weight": 0.9
+    },
+    {
+      "source": "FE",
+      "target": "DR",
+      "relationship": "related",
+      "weight": 0.7
+    },
+    {
+      "source": "DP",
+      "target": "FE",
+      "relationship": "leads_to",
+      "weight": 0.8
+    },
+    {
+      "source": "DB",
+      "target": "SQL",
+      "relationship": "uses",
+      "weight": 0.9
+    },
+    {
+      "source": "REG",
+      "target": "TS",
+      "relationship": "applies_to",
+      "weight": 0.7
+    }
+  ],
+  "learning_paths": [
+    {
+      "name": "Beginner to Intermediate",
+      "nodes": ["DS", "STAT", "CS", "DA", "EDA", "DV", "DP", "PROG", "PYTHON", "COMMS"],
+      "duration": "12 weeks"
+    },
+    {
+      "name": "Machine Learning Focus",
+      "nodes": ["DS", "ML", "STAT", "SL", "REG", "CLASS", "EVAL", "PYTHON", "PROG", "DK"],
+      "duration": "16 weeks"
+    },
+    {
+      "name": "Big Data Focus",
+      "nodes": ["DS", "BD", "CC", "DIS", "PROG", "PYTHON", "DB", "SQL", "DEPLOY"],
+      "duration": "14 weeks"
+    },
+    {
+      "name": "Data Analysis Focus",
+      "nodes": ["DS", "DA", "EDA", "CDA", "STAT", "DV", "COMMS", "PYTHON", "R"],
+      "duration": "12 weeks"
+    },
+    {
+      "name": "Comprehensive Path",
+      "nodes": ["DS", "STAT", "CS", "MATH", "DA", "ML", "ETH", "DEPLOY", "COMMS", "PYTHON", "BD", "DK"],
+      "duration": "24 weeks"
+    }
+  ],
+  "key_relationships": {
+    "foundation_concepts": ["STAT", "MATH", "CS", "PROB"],
+    "core_processes": ["DA", "ML", "FE", "EVAL"],
+    "tools_technologies": ["PYTHON", "R", "SQL", "DB", "CC"],
+    "ethical_aspects": ["PRIV", "BIAS", "EXPL"],
+    "output_activities": ["COMMS", "DEPLOY", "DV"]
+  }
+}

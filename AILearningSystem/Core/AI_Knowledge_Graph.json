@@ -1,0 +1,503 @@
+{
+  "metadata": {
+    "title": "AI Concepts Knowledge Graph",
+    "description": "Comprehensive interconnected knowledge graph of Artificial Intelligence concepts, techniques, applications, and related domains",
+    "version": "1.0",
+    "last_updated": "2024",
+    "domain": "Artificial Intelligence"
+  },
+  "nodes": [
+    {
+      "id": "ai_core",
+      "label": "Artificial Intelligence",
+      "type": "main_concept",
+      "definition": "Capability of computational systems to perform tasks typically associated with human intelligence",
+      "subtypes": ["Narrow AI", "General AI", "Super AI"]
+    },
+    {
+      "id": "ml",
+      "label": "Machine Learning",
+      "type": "technique",
+      "definition": "Systems that improve from experience without explicit programming",
+      "parent": "ai_core"
+    },
+    {
+      "id": "supervised_learning",
+      "label": "Supervised Learning",
+      "type": "technique",
+      "definition": "Learning from labeled examples with known correct outputs",
+      "parent": "ml",
+      "examples": ["Classification", "Regression"]
+    },
+    {
+      "id": "unsupervised_learning",
+      "label": "Unsupervised Learning",
+      "type": "technique",
+      "definition": "Finding patterns in unlabeled data",
+      "parent": "ml",
+      "examples": ["Clustering", "Dimensionality Reduction"]
+    },
+    {
+      "id": "reinforcement_learning",
+      "label": "Reinforcement Learning",
+      "type": "technique",
+      "definition": "Learning through interaction with environment using rewards",
+      "parent": "ml",
+      "examples": ["Q-Learning", "Policy Gradients"]
+    },
+    {
+      "id": "deep_learning",
+      "label": "Deep Learning",
+      "type": "technique",
+      "definition": "Machine learning using deep neural networks with multiple layers",
+      "parent": "ml",
+      "key_concepts": ["Neural Networks", "Feature Extraction", "Representation Learning"]
+    },
+    {
+      "id": "neural_networks",
+      "label": "Artificial Neural Networks",
+      "type": "technique",
+      "definition": "Computing systems inspired by biological neural networks",
+      "parent": "deep_learning",
+      "subtypes": ["Feedforward", "Recurrent", "Convolutional", "Transformer"]
+    },
+    {
+      "id": "cnn",
+      "label": "Convolutional Neural Networks",
+      "type": "architecture",
+      "definition": "Neural networks specialized for image and spatial data processing",
+      "parent": "neural_networks",
+      "applications": ["Image Recognition", "Object Detection", "Medical Imaging"]
+    },
+    {
+      "id": "rnn",
+      "label": "Recurrent Neural Networks",
+      "type": "architecture",
+      "definition": "Networks that process sequential data with memory",
+      "parent": "neural_networks",
+      "applications": ["Time Series", "Language Modeling", "Speech Recognition"]
+    },
+    {
+      "id": "transformer",
+      "label": "Transformer Networks",
+      "type": "architecture",
+      "definition": "Architecture using attention mechanisms for sequence modeling",
+      "parent": "neural_networks",
+      "breakthrough_moment": "2017",
+      "applications": ["Machine Translation", "Language Models", "Multimodal AI"]
+    },
+    {
+      "id": "llm",
+      "label": "Large Language Models",
+      "type": "application",
+      "definition": "Transformer-based models trained on massive text corpora",
+      "parent": "transformer",
+      "examples": ["GPT-3", "GPT-4", "Claude", "Bard", "LLaMA"],
+      "capabilities": ["Text Generation", "Question Answering", "Code Generation"]
+    },
+    {
+      "id": "nlp",
+      "label": "Natural Language Processing",
+      "type": "domain",
+      "definition": "AI techniques for understanding and generating human language",
+      "parent": "ai_core",
+      "key_tasks": ["Text Classification", "NER", "Machine Translation", "Sentiment Analysis"]
+    },
+    {
+      "id": "cv",
+      "label": "Computer Vision",
+      "type": "domain",
+      "definition": "AI techniques for understanding and interpreting visual information",
+      "parent": "ai_core",
+      "key_tasks": ["Image Classification", "Object Detection", "Segmentation", "Pose Estimation"]
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics",
+      "type": "domain",
+      "definition": "Application of AI to autonomous physical systems",
+      "parent": "ai_core",
+      "components": ["Perception", "Planning", "Control", "Learning"]
+    },
+    {
+      "id": "knowledge_rep",
+      "label": "Knowledge Representation",
+      "type": "technique",
+      "definition": "Structuring information for machine processing and reasoning",
+      "parent": "ai_core",
+      "approaches": ["Semantic Networks", "Ontologies", "Knowledge Graphs", "Logic Systems"]
+    },
+    {
+      "id": "symbolic_ai",
+      "label": "Symbolic AI",
+      "type": "approach",
+      "definition": "Rule-based AI using explicit logical representations",
+      "parent": "ai_core",
+      "characteristics": ["Transparent", "Explainable", "Limited Scalability"]
+    },
+    {
+      "id": "probabilistic_methods",
+      "label": "Probabilistic Methods",
+      "type": "technique",
+      "definition": "Techniques for handling uncertainty and probability distributions",
+      "parent": "ai_core",
+      "methods": ["Bayesian Networks", "Markov Models", "Probabilistic Graphical Models"]
+    },
+    {
+      "id": "search_optimization",
+      "label": "Search and Optimization",
+      "type": "technique",
+      "definition": "Algorithms for finding optimal solutions in large search spaces",
+      "parent": "ai_core",
+      "methods": ["State Space Search", "Local Search", "Genetic Algorithms"]
+    },
+    {
+      "id": "healthcare_ai",
+      "label": "AI in Healthcare",
+      "type": "application_domain",
+      "definition": "Application of AI to medical diagnosis, treatment, and research",
+      "parent": "ai_core",
+      "use_cases": ["Diagnostic Imaging", "Drug Discovery", "Treatment Planning", "Patient Monitoring"]
+    },
+    {
+      "id": "autonomous_vehicles",
+      "label": "Autonomous Vehicles",
+      "type": "application",
+      "definition": "Self-driving vehicles using AI for navigation and decision-making",
+      "parent": "ai_core",
+      "technologies": ["Computer Vision", "Sensor Fusion", "Reinforcement Learning"]
+    },
+    {
+      "id": "gaming_ai",
+      "label": "Game-Playing AI",
+      "type": "application",
+      "definition": "AI systems designed to play games at expert or superhuman level",
+      "parent": "ai_core",
+      "milestones": ["Deep Blue vs Kasparov", "AlphaGo vs Lee Sedol", "AlphaStar"]
+    },
+    {
+      "id": "generative_ai",
+      "label": "Generative AI",
+      "type": "technique",
+      "definition": "AI models that generate new data samples from learned distributions",
+      "parent": "deep_learning",
+      "types": ["GANs", "Diffusion Models", "VAEs", "Autoregressive Models"]
+    },
+    {
+      "id": "gans",
+      "label": "Generative Adversarial Networks",
+      "type": "architecture",
+      "definition": "Two networks competing - one generates, one discriminates",
+      "parent": "generative_ai",
+      "applications": ["Image Generation", "Style Transfer", "Data Augmentation"]
+    },
+    {
+      "id": "diffusion_models",
+      "label": "Diffusion Models",
+      "type": "architecture",
+      "definition": "Models that generate data by gradually removing noise",
+      "parent": "generative_ai",
+      "breakthrough_moment": "2020-2021",
+      "applications": ["Text-to-Image", "Image Inpainting", "Video Generation"]
+    },
+    {
+      "id": "ai_ethics",
+      "label": "AI Ethics",
+      "type": "field",
+      "definition": "Study of ethical principles and responsible development of AI",
+      "parent": "ai_core",
+      "concerns": ["Bias and Fairness", "Privacy", "Transparency", "Accountability"]
+    },
+    {
+      "id": "ai_safety",
+      "label": "AI Safety",
+      "type": "field",
+      "definition": "Research on ensuring AI systems are safe and aligned with human values",
+      "parent": "ai_core",
+      "focus_areas": ["Alignment Problem", "Robustness", "Interpretability", "Control"]
+    },
+    {
+      "id": "agi",
+      "label": "Artificial General Intelligence",
+      "type": "future_concept",
+      "definition": "Hypothetical AI with human-level general intelligence",
+      "parent": "ai_core",
+      "status": "Theoretical",
+      "timeline": "Unknown"
+    },
+    {
+      "id": "ai_winter",
+      "label": "AI Winter",
+      "type": "historical_event",
+      "definition": "Periods of reduced AI research and funding due to unmet expectations",
+      "parent": "ai_core",
+      "instances": ["1966-1974", "1974-1980"]
+    },
+    {
+      "id": "machine_perception",
+      "label": "Machine Perception",
+      "type": "capability",
+      "definition": "AI's ability to perceive and understand sensory data",
+      "parent": "ai_core",
+      "modalities": ["Vision", "Hearing", "Touch", "Smell"]
+    },
+    {
+      "id": "reasoning",
+      "label": "Reasoning and Logic",
+      "type": "capability",
+      "definition": "AI's ability to draw conclusions and solve problems logically",
+      "parent": "ai_core",
+      "types": ["Deductive", "Inductive", "Abductive"]
+    },
+    {
+      "id": "transfer_learning",
+      "label": "Transfer Learning",
+      "type": "technique",
+      "definition": "Applying knowledge learned from one task to another task",
+      "parent": "ml",
+      "benefits": ["Reduced Training Data", "Faster Convergence", "Better Generalization"]
+    },
+    {
+      "id": "meta_learning",
+      "label": "Meta-Learning",
+      "type": "technique",
+      "definition": "Learning how to learn - optimizing the learning process itself",
+      "parent": "ml",
+      "applications": ["Few-shot Learning", "Learning to Learn"]
+    },
+    {
+      "id": "fairness_bias",
+      "label": "Fairness and Bias",
+      "type": "ethics_concern",
+      "definition": "Ensuring AI systems don't perpetuate or amplify biases",
+      "parent": "ai_ethics",
+      "mitigation": ["Diverse Data", "Fairness Metrics", "Regular Audits"]
+    },
+    {
+      "id": "privacy",
+      "label": "Privacy in AI",
+      "type": "ethics_concern",
+      "definition": "Protecting individual privacy in AI systems and data",
+      "parent": "ai_ethics",
+      "techniques": ["Federated Learning", "Differential Privacy", "Anonymization"]
+    },
+    {
+      "id": "explainability",
+      "label": "Explainability and Interpretability",
+      "type": "ethics_concern",
+      "definition": "Making AI decisions understandable to humans",
+      "parent": "ai_ethics",
+      "methods": ["LIME", "SHAP", "Attention Visualization"]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ai_core",
+      "target": "ml",
+      "relationship": "contains",
+      "strength": "strong"
+    },
+    {
+      "source": "ai_core",
+      "target": "nlp",
+      "relationship": "contains",
+      "strength": "strong"
+    },
+    {
+      "source": "ai_core",
+      "target": "cv",
+      "relationship": "contains",
+      "strength": "strong"
+    },
+    {
+      "source": "ml",
+      "target": "supervised_learning",
+      "relationship": "type_of",
+      "strength": "strong"
+    },
+    {
+      "source": "ml",
+      "target": "deep_learning",
+      "relationship": "subset",
+      "strength": "strong"
+    },
+    {
+      "source": "deep_learning",
+      "target": "neural_networks",
+      "relationship": "uses",
+      "strength": "strong"
+    },
+    {
+      "source": "neural_networks",
+      "target": "cnn",
+      "relationship": "type_of",
+      "strength": "strong"
+    },
+    {
+      "source": "neural_networks",
+      "target": "transformer",
+      "relationship": "evolution_of",
+      "strength": "strong"
+    },
+    {
+      "source": "transformer",
+      "target": "llm",
+      "relationship": "powers",
+      "strength": "strong"
+    },
+    {
+      "source": "llm",
+      "target": "nlp",
+      "relationship": "application_in",
+      "strength": "very_strong"
+    },
+    {
+      "source": "cnn",
+      "target": "cv",
+      "relationship": "core_technique",
+      "strength": "very_strong"
+    },
+    {
+      "source": "reinforcement_learning",
+      "target": "gaming_ai",
+      "relationship": "enables",
+      "strength": "strong"
+    },
+    {
+      "source": "generative_ai",
+      "target": "gans",
+      "relationship": "type_of",
+      "strength": "strong"
+    },
+    {
+      "source": "knowledge_rep",
+      "target": "reasoning",
+      "relationship": "enables",
+      "strength": "strong"
+    },
+    {
+      "source": "probabilistic_methods",
+      "target": "ml",
+      "relationship": "subset_of",
+      "strength": "medium"
+    },
+    {
+      "source": "ai_ethics",
+      "target": "fairness_bias",
+      "relationship": "addresses",
+      "strength": "strong"
+    },
+    {
+      "source": "ai_ethics",
+      "target": "privacy",
+      "relationship": "addresses",
+      "strength": "strong"
+    },
+    {
+      "source": "ai_ethics",
+      "target": "explainability",
+      "relationship": "addresses",
+      "strength": "strong"
+    },
+    {
+      "source": "ai_safety",
+      "target": "agi",
+      "relationship": "concerns",
+      "strength": "medium"
+    },
+    {
+      "source": "transfer_learning",
+      "target": "ml",
+      "relationship": "technique_in",
+      "strength": "medium"
+    },
+    {
+      "source": "meta_learning",
+      "target": "ml",
+      "relationship": "technique_in",
+      "strength": "medium"
+    },
+    {
+      "source": "autonomous_vehicles",
+      "target": "cv",
+      "relationship": "uses",
+      "strength": "strong"
+    },
+    {
+      "source": "autonomous_vehicles",
+      "target": "reinforcement_learning",
+      "relationship": "uses",
+      "strength": "medium"
+    }
+  ],
+  "categories": {
+    "techniques": [
+      "Machine Learning",
+      "Deep Learning",
+      "Symbolic AI",
+      "Probabilistic Methods",
+      "Search and Optimization",
+      "Knowledge Representation"
+    ],
+    "domains": [
+      "Natural Language Processing",
+      "Computer Vision",
+      "Robotics",
+      "AI in Healthcare",
+      "Game-Playing AI",
+      "Autonomous Vehicles"
+    ],
+    "architectures": [
+      "Convolutional Neural Networks",
+      "Recurrent Neural Networks",
+      "Transformer Networks",
+      "Generative Adversarial Networks",
+      "Diffusion Models"
+    ],
+    "ethics_safety": [
+      "AI Ethics",
+      "AI Safety",
+      "Fairness and Bias",
+      "Privacy in AI",
+      "Explainability and Interpretability"
+    ]
+  },
+  "learning_paths": [
+    {
+      "path_id": "beginner",
+      "name": "Beginner's AI Journey",
+      "nodes": [
+        "ai_core",
+        "ml",
+        "supervised_learning",
+        "neural_networks",
+        "nlp",
+        "cv"
+      ]
+    },
+    {
+      "path_id": "intermediate",
+      "name": "Intermediate Deep Learning",
+      "nodes": [
+        "deep_learning",
+        "cnn",
+        "rnn",
+        "transformer",
+        "transfer_learning",
+        "generative_ai"
+      ]
+    },
+    {
+      "path_id": "advanced",
+      "name": "Advanced AI Research",
+      "nodes": [
+        "llm",
+        "meta_learning",
+        "diffusion_models",
+        "ai_safety",
+        "agi",
+        "explainability"
+      ]
+    }
+  ]
+}
