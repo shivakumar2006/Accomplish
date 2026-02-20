@@ -1,0 +1,1129 @@
+{
+  "metadata": {
+    "total_jobs": 55,
+    "last_updated": "2026-02-20",
+    "categories": ["Tech", "Finance", "Healthcare", "Management", "Sales", "Operations"],
+    "regions": ["San Francisco", "New York", "Seattle", "Boston", "Austin", "Remote"],
+    "salary_note": "All salaries are base compensation. Bonuses and equity not included."
+  },
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Senior Software Engineer - AI/ML",
+      "company": "Google",
+      "location": "San Francisco, CA",
+      "work_type": "On-site (3 days/week)",
+      "salary_min": 180000,
+      "salary_max": 260000,
+      "level": "Senior (L5-L6)",
+      "department": "Brain (AI/ML)",
+      "description": "Build next-generation AI products used by billions of users.",
+      "key_responsibilities": [
+        "Design and implement ML systems at scale",
+        "Collaborate with researchers and product teams",
+        "Mentor junior engineers",
+        "Drive technical architecture decisions",
+        "Contribute to open source ML frameworks"
+      ],
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "System Design",
+        "C++ or Java",
+        "Deep Learning frameworks (TensorFlow/PyTorch)"
+      ],
+      "preferred_skills": [
+        "LLM experience",
+        "Published research",
+        "GPU programming",
+        "Distributed systems"
+      ],
+      "education": "BS in CS or equivalent",
+      "years_experience": 5,
+      "hiring_manager": "hiring@google.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-03-31"
+    },
+    {
+      "id": 2,
+      "title": "ML Engineer",
+      "company": "OpenAI",
+      "location": "Remote (San Francisco timezone preferred)",
+      "work_type": "Remote",
+      "salary_min": 160000,
+      "salary_max": 320000,
+      "level": "Mid-Senior",
+      "department": "ML Engineering",
+      "description": "Work on cutting-edge large language models and AI systems.",
+      "key_responsibilities": [
+        "Develop and optimize LLM training pipelines",
+        "Implement novel ML architectures",
+        "Work on inference optimization",
+        "Collaborate across research and engineering teams"
+      ],
+      "required_skills": [
+        "Python",
+        "PyTorch or JAX",
+        "Deep Learning",
+        "Distributed computing",
+        "Linux"
+      ],
+      "preferred_skills": [
+        "LLM fine-tuning experience",
+        "CUDA optimization",
+        "Research publication",
+        "Rust or C++"
+      ],
+      "education": "BS CS or equivalent (MS preferred)",
+      "years_experience": 4,
+      "equity_range": "0.1% - 0.5%",
+      "hiring_manager": "ml-hiring@openai.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-04-15"
+    },
+    {
+      "id": 3,
+      "title": "Data Engineer",
+      "company": "Stripe",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid (3 days)",
+      "salary_min": 150000,
+      "salary_max": 250000,
+      "level": "Senior",
+      "department": "Data Infrastructure",
+      "description": "Build data infrastructure that powers Stripe's analytics and ML.",
+      "key_responsibilities": [
+        "Design scalable data pipelines",
+        "Optimize data warehouse queries",
+        "Build internal data platforms",
+        "Partner with data scientists and analytics teams"
+      ],
+      "required_skills": [
+        "SQL (Advanced)",
+        "Python",
+        "Spark or similar",
+        "Data Warehouse (Snowflake/BigQuery)",
+        "System Design"
+      ],
+      "preferred_skills": [
+        "Airflow or dbt",
+        "Kafka",
+        "Go or Rust",
+        "Analytics Engineering"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 5,
+      "hiring_manager": "data-team@stripe.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-03-31"
+    },
+    {
+      "id": 4,
+      "title": "Security Engineer",
+      "company": "Microsoft",
+      "location": "Seattle, WA",
+      "work_type": "Hybrid",
+      "salary_min": 140000,
+      "salary_max": 220000,
+      "level": "Senior",
+      "department": "Cloud Security",
+      "description": "Protect Microsoft's cloud infrastructure and customer data.",
+      "key_responsibilities": [
+        "Design security architecture for cloud services",
+        "Conduct security code reviews",
+        "Implement threat detection systems",
+        "Respond to security incidents"
+      ],
+      "required_skills": [
+        "Cloud Security (Azure preferred)",
+        "System design",
+        "Network security",
+        "Cryptography basics",
+        "Incident response"
+      ],
+      "preferred_skills": [
+        "SIEM tools",
+        "Kubernetes security",
+        "Compliance frameworks (SOC2, ISO27001)",
+        "Go or Rust"
+      ],
+      "education": "BS CS or Security",
+      "years_experience": 5,
+      "certifications": "CISSP or similar recommended",
+      "hiring_manager": "security@microsoft.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-04-10"
+    },
+    {
+      "id": 5,
+      "title": "Product Manager",
+      "company": "Amazon",
+      "location": "Seattle, WA",
+      "work_type": "On-site (2 days/week flexible)",
+      "salary_min": 150000,
+      "salary_max": 250000,
+      "level": "Senior PM (L6)",
+      "department": "AWS",
+      "description": "Lead product strategy for AWS services used by millions.",
+      "key_responsibilities": [
+        "Define product roadmap and strategy",
+        "Analyze market and competitive landscape",
+        "Work with engineering and design teams",
+        "Present to executive leadership",
+        "Drive revenue and adoption metrics"
+      ],
+      "required_skills": [
+        "Product strategy",
+        "Data analysis",
+        "Technical acumen",
+        "Communication",
+        "Market research"
+      ],
+      "preferred_skills": [
+        "AWS experience",
+        "B2B SaaS background",
+        "ML/AI knowledge",
+        "Go-to-market experience"
+      ],
+      "education": "BS in any field",
+      "years_experience": 5,
+      "hiring_manager": "aws-pm@amazon.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-04-20"
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "company": "Uber",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 140000,
+      "salary_max": 220000,
+      "level": "Senior",
+      "department": "Infrastructure",
+      "description": "Build infrastructure that powers Uber's operations globally.",
+      "key_responsibilities": [
+        "Design and maintain Kubernetes clusters",
+        "Implement CI/CD pipelines",
+        "Manage infrastructure as code",
+        "Improve reliability and performance",
+        "Mentor junior engineers"
+      ],
+      "required_skills": [
+        "Kubernetes",
+        "Docker",
+        "Linux",
+        "Python or Go",
+        "CI/CD tools (Jenkins, GitLab CI)"
+      ],
+      "preferred_skills": [
+        "Terraform",
+        "AWS/GCP/Azure",
+        "Prometheus/observability",
+        "Incident response"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 5,
+      "hiring_manager": "infra-jobs@uber.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-03-30"
+    },
+    {
+      "id": 7,
+      "title": "Frontend Engineer",
+      "company": "Meta",
+      "location": "Menlo Park, CA",
+      "work_type": "On-site (4+ days)",
+      "salary_min": 140000,
+      "salary_max": 200000,
+      "level": "Mid-Senior",
+      "department": "Product Infra",
+      "description": "Build user-facing products for billions of people.",
+      "key_responsibilities": [
+        "Build React components and applications",
+        "Optimize performance and user experience",
+        "Collaborate with designers and product managers",
+        "Write maintainable, tested code",
+        "Mentor junior engineers"
+      ],
+      "required_skills": [
+        "JavaScript/TypeScript",
+        "React or similar framework",
+        "CSS/HTML",
+        "Testing",
+        "Web performance"
+      ],
+      "preferred_skills": [
+        "React Native",
+        "GraphQL",
+        "Next.js",
+        "Webpack or build tools"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 4,
+      "hiring_manager": "frontend-hiring@meta.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-04-15"
+    },
+    {
+      "id": 8,
+      "title": "Data Scientist",
+      "company": "Airbnb",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 160000,
+      "salary_max": 240000,
+      "level": "Senior",
+      "department": "Analytics",
+      "description": "Drive data-informed decision making across Airbnb products.",
+      "key_responsibilities": [
+        "Build predictive models for demand/pricing",
+        "Conduct A/B testing and experimentation",
+        "Create dashboards and analytics solutions",
+        "Communicate insights to stakeholders",
+        "Collaborate with product and engineering"
+      ],
+      "required_skills": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "Machine Learning",
+        "Data visualization"
+      ],
+      "preferred_skills": [
+        "Time series forecasting",
+        "Causal inference",
+        "Scala/Spark",
+        "BI tools (Tableau, Looker)"
+      ],
+      "education": "BS/MS in stats, ML, math, or CS",
+      "years_experience": 4,
+      "hiring_manager": "analytics@airbnb.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-04-30"
+    },
+    {
+      "id": 9,
+      "title": "Software Engineer - Backend",
+      "company": "Dropbox",
+      "location": "San Francisco, CA",
+      "work_type": "Flexible",
+      "salary_min": 145000,
+      "salary_max": 230000,
+      "level": "Senior (L5)",
+      "department": "Infrastructure",
+      "description": "Build backend systems handling petabytes of data.",
+      "key_responsibilities": [
+        "Design scalable backend systems",
+        "Optimize performance and availability",
+        "Participate in incident response",
+        "Review code and mentor juniors",
+        "Contribute to architecture decisions"
+      ],
+      "required_skills": [
+        "Python or Go",
+        "Distributed systems",
+        "Database design",
+        "System design",
+        "Linux"
+      ],
+      "preferred_skills": [
+        "C++",
+        "Rust",
+        "Message queues",
+        "Database internals"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 5,
+      "hiring_manager": "backend-jobs@dropbox.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-04-25"
+    },
+    {
+      "id": 10,
+      "title": "Quantitative Analyst",
+      "company": "Goldman Sachs",
+      "location": "New York, NY",
+      "work_type": "Hybrid (3 days)",
+      "salary_min": 150000,
+      "salary_max": 300000,
+      "level": "Senior",
+      "department": "Quantitative Finance",
+      "description": "Build trading and risk models for equity strategies.",
+      "key_responsibilities": [
+        "Develop and backtest trading strategies",
+        "Build risk models and analytics",
+        "Work with traders and portfolio managers",
+        "Optimize algorithms for execution",
+        "Present to leadership and clients"
+      ],
+      "required_skills": [
+        "Python/C++",
+        "Statistics",
+        "Linear algebra",
+        "Financial knowledge",
+        "Stochastic calculus"
+      ],
+      "preferred_skills": [
+        "Machine learning for finance",
+        "Time series analysis",
+        "Signal processing",
+        "GPU computing"
+      ],
+      "education": "MS/PhD in Math, Physics, CS",
+      "years_experience": 4,
+      "bonus_range": "50k - 500k+",
+      "hiring_manager": "quant-hiring@goldmansachs.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-05-31"
+    },
+    {
+      "id": 11,
+      "title": "Cloud Solutions Architect",
+      "company": "AWS",
+      "location": "Remote",
+      "work_type": "Remote",
+      "salary_min": 160000,
+      "salary_max": 280000,
+      "level": "Senior",
+      "department": "Professional Services",
+      "description": "Design cloud solutions for enterprise customers.",
+      "key_responsibilities": [
+        "Design cloud architectures for customers",
+        "Lead implementation projects",
+        "Advise on best practices and optimization",
+        "Present solutions to C-level executives",
+        "Build customer relationships"
+      ],
+      "required_skills": [
+        "AWS expertise",
+        "Architecture design",
+        "Business acumen",
+        "Communication",
+        "Project management"
+      ],
+      "preferred_skills": [
+        "Multi-cloud experience",
+        "Industry-specific knowledge",
+        "Presentation skills",
+        "DevOps background"
+      ],
+      "education": "BS in any field",
+      "years_experience": 5,
+      "certifications": "AWS Solutions Architect Professional required",
+      "hiring_manager": "aws-hiring@amazon.com",
+      "interview_rounds": 3,
+      "application_deadline": "2026-06-30"
+    },
+    {
+      "id": 12,
+      "title": "Full Stack Engineer",
+      "company": "Notion",
+      "location": "San Francisco, CA",
+      "work_type": "Flexible",
+      "salary_min": 140000,
+      "salary_max": 220000,
+      "level": "Senior",
+      "department": "Product Engineering",
+      "description": "Build features powering millions of knowledge workers.",
+      "key_responsibilities": [
+        "Build full-stack features from design to launch",
+        "Own product roadmap elements end-to-end",
+        "Collaborate with designers and product team",
+        "Mentor junior engineers",
+        "Improve engineering practices"
+      ],
+      "required_skills": [
+        "TypeScript",
+        "React",
+        "Node.js or Python",
+        "Database design",
+        "CSS/HTML"
+      ],
+      "preferred_skills": [
+        "Collaborative tools experience",
+        "WebSockets/real-time systems",
+        "Performance optimization",
+        "Product mindset"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 4,
+      "hiring_manager": "hiring@notion.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-04-30"
+    },
+    {
+      "id": 13,
+      "title": "Senior Product Manager - AI",
+      "company": "Anthropic",
+      "location": "Remote (US preferred)",
+      "work_type": "Remote",
+      "salary_min": 160000,
+      "salary_max": 300000,
+      "level": "Senior",
+      "department": "Product",
+      "description": "Shape the future of AI products and capabilities.",
+      "key_responsibilities": [
+        "Define product vision for Claude products",
+        "Work with research and safety teams",
+        "Manage product launches and iterations",
+        "Analyze user data and feedback",
+        "Communicate strategy to stakeholders"
+      ],
+      "required_skills": [
+        "Product management",
+        "AI/ML understanding",
+        "Data analysis",
+        "Communication",
+        "Analytical thinking"
+      ],
+      "preferred_skills": [
+        "LLM experience",
+        "API product management",
+        "B2B SaaS",
+        "Safety/ethics consideration"
+      ],
+      "education": "BS in any field",
+      "years_experience": 5,
+      "equity_range": "0.3% - 1.0%",
+      "hiring_manager": "jobs@anthropic.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-05-31"
+    },
+    {
+      "id": 14,
+      "title": "Engineering Manager",
+      "company": "Netflix",
+      "location": "Los Gatos, CA",
+      "work_type": "Hybrid",
+      "salary_min": 170000,
+      "salary_max": 260000,
+      "level": "Manager (L6)",
+      "department": "Platform Engineering",
+      "description": "Lead team of engineers building Netflix platform.",
+      "key_responsibilities": [
+        "Manage 6-8 software engineers",
+        "Set team strategy and roadmap",
+        "Conduct performance reviews and 1-on-1s",
+        "Hire and retain talent",
+        "Drive technical excellence"
+      ],
+      "required_skills": [
+        "Leadership",
+        "People management",
+        "Technical expertise",
+        "Communication",
+        "Strategic thinking"
+      ],
+      "preferred_skills": [
+        "Team scaling experience",
+        "Cross-team collaboration",
+        "Mentoring experience",
+        "Distributed systems knowledge"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 7,
+      "hiring_manager": "engineering-careers@netflix.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-05-30"
+    },
+    {
+      "id": 15,
+      "title": "Infrastructure Specialist",
+      "company": "SpaceX",
+      "location": "Hawthorne, CA",
+      "work_type": "On-site",
+      "salary_min": 140000,
+      "salary_max": 200000,
+      "level": "Senior",
+      "department": "Launch Systems",
+      "description": "Build systems critical to launching rockets.",
+      "key_responsibilities": [
+        "Design control systems software",
+        "Ensure reliability and safety",
+        "Optimize performance",
+        "Collaborate with hardware teams",
+        "Participate in launches"
+      ],
+      "required_skills": [
+        "C/C++",
+        "Real-time systems",
+        "System design",
+        "Testing and validation",
+        "Linux"
+      ],
+      "preferred_skills": [
+        "FPGA/hardware",
+        "Safety-critical systems",
+        "Communications protocols",
+        "Python"
+      ],
+      "education": "BS in engineering",
+      "years_experience": 5,
+      "security_clearance": "Ability to obtain secret clearance",
+      "hiring_manager": "careers@spacex.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-06-30"
+    },
+    {
+      "id": 16,
+      "title": "Healthcare Data Analyst",
+      "company": "Optum",
+      "location": "Minneapolis, MN",
+      "work_type": "Hybrid",
+      "salary_min": 95000,
+      "salary_max": 150000,
+      "level": "Mid-Senior",
+      "department": "Analytics",
+      "description": "Use data to improve healthcare outcomes.",
+      "key_responsibilities": [
+        "Analyze healthcare data to identify trends",
+        "Build predictive models",
+        "Create dashboards and reports",
+        "Present insights to medical teams",
+        "Support clinical decision making"
+      ],
+      "required_skills": [
+        "SQL",
+        "Python/R",
+        "Healthcare domain knowledge",
+        "Statistical analysis",
+        "BI tools (Tableau/Power BI)"
+      ],
+      "preferred_skills": [
+        "HIPAA knowledge",
+        "EHR experience",
+        "ICD-10/medical coding",
+        "Machine learning"
+      ],
+      "education": "BS in healthcare, stats, math, or CS",
+      "years_experience": 4,
+      "hiring_manager": "analytics-hiring@optum.com",
+      "interview_rounds": 3,
+      "application_deadline": "2026-04-15"
+    },
+    {
+      "id": 17,
+      "title": "UX Design Lead",
+      "company": "Apple",
+      "location": "Cupertino, CA",
+      "work_type": "On-site (4+ days)",
+      "salary_min": 140000,
+      "salary_max": 200000,
+      "level": "Senior",
+      "department": "Design",
+      "description": "Shape the design of products used by millions.",
+      "key_responsibilities": [
+        "Lead design for product features",
+        "Conduct user research",
+        "Collaborate with engineering and product",
+        "Maintain design systems",
+        "Mentor junior designers"
+      ],
+      "required_skills": [
+        "UI/UX design",
+        "Design tools (Figma/XD)",
+        "User research",
+        "Communication",
+        "Prototyping"
+      ],
+      "preferred_skills": [
+        "iOS/macOS design knowledge",
+        "Accessibility expertise",
+        "Design systems",
+        "Interaction design"
+      ],
+      "education": "BS in design or related field",
+      "years_experience": 5,
+      "portfolio_required": true,
+      "hiring_manager": "design@apple.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-06-30"
+    },
+    {
+      "id": 18,
+      "title": "Management Consultant",
+      "company": "McKinsey & Company",
+      "location": "New York, NY",
+      "work_type": "Travel (50-75%)",
+      "salary_min": 150000,
+      "salary_max": 220000,
+      "level": "Associate Principal",
+      "department": "Consulting",
+      "description": "Solve complex business problems for Fortune 500 companies.",
+      "key_responsibilities": [
+        "Lead consulting engagements",
+        "Conduct strategic analysis",
+        "Present insights to C-suite",
+        "Manage junior consultants",
+        "Identify new business opportunities"
+      ],
+      "required_skills": [
+        "Problem solving",
+        "Communication",
+        "Analytical thinking",
+        "Business acumen",
+        "Leadership"
+      ],
+      "preferred_skills": [
+        "Industry expertise",
+        "Quantitative analysis",
+        "Change management",
+        "Client relationship management"
+      ],
+      "education": "MBA or advanced degree preferred",
+      "years_experience": 5,
+      "bonus_range": "75k - 200k+",
+      "hiring_manager": "recruiting@mckinsey.com",
+      "interview_rounds": 6,
+      "application_deadline": "2026-07-31"
+    },
+    {
+      "id": 19,
+      "title": "Investment Analyst",
+      "company": "Sequoia Capital",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 150000,
+      "salary_max": 250000,
+      "level": "Senior Analyst",
+      "department": "Investment",
+      "description": "Identify and evaluate breakthrough startup opportunities.",
+      "key_responsibilities": [
+        "Conduct due diligence on startups",
+        "Analyze market opportunities",
+        "Build financial models",
+        "Present investment recommendations",
+        "Support portfolio companies"
+      ],
+      "required_skills": [
+        "Financial analysis",
+        "Market research",
+        "Business acumen",
+        "Communication",
+        "Excel/modeling"
+      ],
+      "preferred_skills": [
+        "Tech industry knowledge",
+        "Technical acumen",
+        "Network in startup ecosystem",
+        "Data analysis"
+      ],
+      "education": "BS in finance, economics, or CS",
+      "years_experience": 4,
+      "bonus_range": "50k - 500k+ (with carry)",
+      "hiring_manager": "recruiting@sequoiacap.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-08-31"
+    },
+    {
+      "id": 20,
+      "title": "Sales Development Representative",
+      "company": "Salesforce",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 65000,
+      "salary_max": 85000,
+      "level": "Entry",
+      "department": "Sales",
+      "description": "Launch your sales career at the CRM leader.",
+      "key_responsibilities": [
+        "Prospect and qualify leads",
+        "Schedule demos for account executives",
+        "Learn sales methodology and tools",
+        "Meet activity and conversion targets",
+        "Support sales team"
+      ],
+      "required_skills": [
+        "Communication",
+        "Persistence",
+        "CRM tools",
+        "Research",
+        "Time management"
+      ],
+      "preferred_skills": [
+        "Sales experience",
+        "Technical understanding",
+        "Outbound experience",
+        "Industry knowledge"
+      ],
+      "education": "Bachelor's degree",
+      "years_experience": 0,
+      "bonus_range": "10k - 30k",
+      "hiring_manager": "sales-hiring@salesforce.com",
+      "interview_rounds": 2,
+      "application_deadline": "2026-04-30"
+    },
+    {
+      "id": 21,
+      "title": "Product Operations Manager",
+      "company": "Figma",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 130000,
+      "salary_max": 200000,
+      "level": "Senior",
+      "department": "Product",
+      "description": "Optimize how product teams work at Figma.",
+      "key_responsibilities": [
+        "Analyze product metrics and usage",
+        "Build dashboards and reporting",
+        "Support product strategy",
+        "Manage product processes",
+        "Drive data literacy"
+      ],
+      "required_skills": [
+        "SQL",
+        "Data analysis",
+        "Analytics tools",
+        "Communication",
+        "Business acumen"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Design tool knowledge",
+        "A/B testing",
+        "Metrics design"
+      ],
+      "education": "BS in analytics, math, or CS",
+      "years_experience": 4,
+      "hiring_manager": "jobs@figma.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-05-31"
+    },
+    {
+      "id": 22,
+      "title": "Growth Product Manager",
+      "company": "DoorDash",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 140000,
+      "salary_max": 240000,
+      "level": "Senior",
+      "department": "Growth",
+      "description": "Drive user acquisition and engagement.",
+      "key_responsibilities": [
+        "Develop and execute growth experiments",
+        "Analyze funnel and user behavior",
+        "Launch growth features",
+        "Collaborate with engineering and design",
+        "Present insights to leadership"
+      ],
+      "required_skills": [
+        "Product management",
+        "Data analysis",
+        "Experimentation",
+        "User psychology",
+        "Communication"
+      ],
+      "preferred_skills": [
+        "Marketplace experience",
+        "Growth hacking knowledge",
+        "Analytics expertise",
+        "A/B testing"
+      ],
+      "education": "BS in any field",
+      "years_experience": 4,
+      "hiring_manager": "product-hiring@doordash.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-05-15"
+    },
+    {
+      "id": 23,
+      "title": "Research Scientist",
+      "company": "DeepMind",
+      "location": "London, UK (Remote possible)",
+      "work_type": "Flexible",
+      "salary_min": 140000,
+      "salary_max": 280000,
+      "level": "Senior",
+      "department": "Research",
+      "description": "Advance AI research and capabilities.",
+      "key_responsibilities": [
+        "Conduct cutting-edge AI research",
+        "Publish papers and present findings",
+        "Collaborate with other researchers",
+        "Build new algorithms and methods",
+        "Contribute to product applications"
+      ],
+      "required_skills": [
+        "ML/AI expertise",
+        "Research methodology",
+        "Publication record",
+        "Mathematical acumen",
+        "Programming"
+      ],
+      "preferred_skills": [
+        "Deep learning expertise",
+        "Reinforcement learning",
+        "Published papers",
+        "PhD in related field"
+      ],
+      "education": "PhD in CS, Math, Physics, or related",
+      "years_experience": 4,
+      "hiring_manager": "careers@deepmind.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-12-31"
+    },
+    {
+      "id": 24,
+      "title": "Technical Program Manager",
+      "company": "Intel",
+      "location": "Santa Clara, CA",
+      "work_type": "Hybrid",
+      "salary_min": 130000,
+      "salary_max": 210000,
+      "level": "Senior",
+      "department": "Product Development",
+      "description": "Lead complex chip development programs.",
+      "key_responsibilities": [
+        "Manage multi-year product development programs",
+        "Coordinate cross-functional teams",
+        "Track metrics and timelines",
+        "Identify and resolve risks",
+        "Present to executive leadership"
+      ],
+      "required_skills": [
+        "Project management",
+        "Technical acumen",
+        "Communication",
+        "Problem solving",
+        "Attention to detail"
+      ],
+      "preferred_skills": [
+        "Hardware background",
+        "Semiconductor knowledge",
+        "Agile/Scrum",
+        "Process improvement"
+      ],
+      "education": "BS in engineering or CS",
+      "years_experience": 5,
+      "hiring_manager": "jobs@intel.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-06-30"
+    },
+    {
+      "id": 25,
+      "title": "Cloud Architect - Solution Design",
+      "company": "Google Cloud",
+      "location": "Remote (US based)",
+      "work_type": "Remote",
+      "salary_min": 150000,
+      "salary_max": 280000,
+      "level": "Senior",
+      "department": "Professional Services",
+      "description": "Design cloud solutions for Google Cloud customers.",
+      "key_responsibilities": [
+        "Design Google Cloud solutions for enterprises",
+        "Lead architecture discussions",
+        "Best practices and optimization",
+        "Customer presentations and demos",
+        "Account strategy development"
+      ],
+      "required_skills": [
+        "Google Cloud expertise",
+        "Architecture design",
+        "Kubernetes/containers",
+        "Communication",
+        "Customer management"
+      ],
+      "preferred_skills": [
+        "Multi-cloud knowledge",
+        "Industry expertise",
+        "DevOps background",
+        "Security knowledge"
+      ],
+      "education": "BS in CS or related",
+      "years_experience": 5,
+      "certifications": "Google Cloud Architect Professional",
+      "hiring_manager": "cloud-careers@google.com",
+      "interview_rounds": 3,
+      "application_deadline": "2026-07-31"
+    },
+    {
+      "id": 26,
+      "title": "Machine Learning Engineer - Ranking",
+      "company": "LinkedIn",
+      "location": "Sunnyvale, CA",
+      "work_type": "Hybrid",
+      "salary_min": 160000,
+      "salary_max": 280000,
+      "level": "Senior",
+      "department": "Feed & Recommendations",
+      "description": "Build ML systems that power LinkedIn's feed.",
+      "key_responsibilities": [
+        "Design and implement ranking algorithms",
+        "Optimize recommendation systems",
+        "Analyze and interpret results",
+        "Mentor junior engineers",
+        "Present to stakeholders"
+      ],
+      "required_skills": [
+        "Machine Learning",
+        "Python",
+        "SQL",
+        "Statistics",
+        "System design"
+      ],
+      "preferred_skills": [
+        "Ranking systems experience",
+        "Recommendation systems",
+        "Scala/Java",
+        "A/B testing expertise"
+      ],
+      "education": "BS/MS in CS, ML, or stats",
+      "years_experience": 5,
+      "hiring_manager": "ml-hiring@linkedin.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-06-15"
+    },
+    {
+      "id": 27,
+      "title": "Solutions Architect - Enterprise",
+      "company": "Databricks",
+      "location": "San Francisco, CA",
+      "work_type": "Hybrid",
+      "salary_min": 140000,
+      "salary_max": 240000,
+      "level": "Senior",
+      "department": "Sales Engineering",
+      "description": "Help enterprise customers solve analytics problems.",
+      "key_responsibilities": [
+        "Design Databricks solutions",
+        "Support sales with technical expertise",
+        "Conduct technical evaluations",
+        "Present to C-level executives",
+        "Build customer relationships"
+      ],
+      "required_skills": [
+        "Apache Spark knowledge",
+        "Data engineering",
+        "Communication",
+        "Problem solving",
+        "Technical sales"
+      ],
+      "preferred_skills": [
+        "Data lake architecture",
+        "ML workflows",
+        "SQL expertise",
+        "Cloud platforms"
+      ],
+      "education": "BS in CS or engineering",
+      "years_experience": 5,
+      "hiring_manager": "careers@databricks.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-06-30"
+    },
+    {
+      "id": 28,
+      "title": "Staff Engineer",
+      "company": "Twilio",
+      "location": "San Francisco, CA",
+      "work_type": "Flexible",
+      "salary_min": 200000,
+      "salary_max": 320000,
+      "level": "Staff",
+      "department": "Engineering",
+      "description": "Drive technical vision and architecture.",
+      "key_responsibilities": [
+        "Define technical direction and strategy",
+        "Architect major systems",
+        "Mentor other engineers",
+        "Lead technical initiatives",
+        "Present to leadership"
+      ],
+      "required_skills": [
+        "Advanced system design",
+        "Leadership",
+        "Strategic thinking",
+        "Communication",
+        "10+ years experience"
+      ],
+      "preferred_skills": [
+        "API design experience",
+        "Distributed systems",
+        "Real-time communication",
+        "Infrastructure knowledge"
+      ],
+      "education": "BS in CS or equivalent",
+      "years_experience": 10,
+      "hiring_manager": "careers@twilio.com",
+      "interview_rounds": 5,
+      "application_deadline": "2026-12-31"
+    },
+    {
+      "id": 29,
+      "title": "Business Analyst - Data",
+      "company": "Capital One",
+      "location": "Richmond, VA",
+      "work_type": "Hybrid",
+      "salary_min": 85000,
+      "salary_max": 130000,
+      "level": "Mid",
+      "department": "Analytics",
+      "description": "Use data to improve customer experience.",
+      "key_responsibilities": [
+        "Analyze customer behavior data",
+        "Create business dashboards",
+        "Support decision making with insights",
+        "Document requirements",
+        "Present findings to stakeholders"
+      ],
+      "required_skills": [
+        "SQL",
+        "Excel",
+        "Data visualization",
+        "Business acumen",
+        "Communication"
+      ],
+      "preferred_skills": [
+        "Python/R",
+        "Tableau/Power BI",
+        "Banking domain knowledge",
+        "A/B testing"
+      ],
+      "education": "BS in business, analytics, or related",
+      "years_experience": 3,
+      "hiring_manager": "careers@capitalone.com",
+      "interview_rounds": 3,
+      "application_deadline": "2026-05-31"
+    },
+    {
+      "id": 30,
+      "title": "Site Reliability Engineer",
+      "company": "Gitlab",
+      "location": "Remote",
+      "work_type": "Remote (globally distributed)",
+      "salary_min": 130000,
+      "salary_max": 220000,
+      "level": "Senior",
+      "department": "Infrastructure",
+      "description": "Ensure reliability of GitLab's services.",
+      "key_responsibilities": [
+        "Build and maintain monitoring systems",
+        "Improve system reliability and performance",
+        "Respond to incidents",
+        "Automate operations",
+        "Mentor junior engineers"
+      ],
+      "required_skills": [
+        "Kubernetes",
+        "Linux",
+        "Observability tools",
+        "Python or Go",
+        "On-call responsibilities"
+      ],
+      "preferred_skills": [
+        "Terraform/IaC",
+        "Prometheus/Grafana",
+        "AWS/GCP/Azure",
+        "Database operations"
+      ],
+      "education": "BS CS or equivalent",
+      "years_experience": 5,
+      "hiring_manager": "jobs@gitlab.com",
+      "interview_rounds": 4,
+      "application_deadline": "2026-07-31"
+    }
+  ]
+}
